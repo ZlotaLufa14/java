@@ -52,6 +52,64 @@
 
         <!-- ZAD 3 -->
 
+        <LinearLayout
+            android:id="@+id/panel2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="#FF121212">
+
+            <TextView
+                android:id="@+id/tvPanelTekst"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Przykładowy tekst panelu"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textAlignment="center" />
+
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Przycisk w panelu" />
+
+        </LinearLayout>
+
+        <RadioGroup
+            android:id="@+id/radioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/tlo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="Tylko tło" />
+
+            <RadioButton
+                android:id="@+id/tekst"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tylko tekst" />
+
+            <RadioButton
+                android:id="@+id/calyPanel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cały panel" />
+
+        </RadioGroup>
+
+        <SeekBar
+            android:id="@+id/seekPanelAlpha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="100" />
+
 
     </LinearLayout>
 </FrameLayout>
